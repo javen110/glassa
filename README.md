@@ -33,15 +33,15 @@ Deleted photos go to the **trash and are kept for 30 days**, so nothing is lost 
 
 ## Screenshots
 
-![Glassa screenshot 1](https://github.com/javen110/glassa/releases/download/v1.0/real-1.jpg)
+![Glassa screenshot 1](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-1.jpg)
 
-![Glassa screenshot 2](https://github.com/javen110/glassa/releases/download/v1.0/real-2.jpg)
+![Glassa screenshot 2](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-2.jpg)
 
-![Glassa screenshot 3](https://github.com/javen110/glassa/releases/download/v1.0/real-3.jpg)
+![Glassa screenshot 3](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-3.jpg)
 
-![Glassa screenshot 4](https://github.com/javen110/glassa/releases/download/v1.0/real-4.jpg)
+![Glassa screenshot 4](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-4.jpg)
 
-![Glassa screenshot 5](https://github.com/javen110/glassa/releases/download/v1.0/real-5.jpg)
+![Glassa screenshot 5](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-5.jpg)
 
 ## Authors
 
