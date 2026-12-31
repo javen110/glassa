@@ -4,14 +4,14 @@
 
 # Glassa · 滑干净
 
-**Swipe left to delete, right to keep. Clean your photo library, fully offline.**
+**Swipe to delete, swipe up to keep. Clean your photo library, fully offline.**
 
 [English](README.md) · [简体中文](README_CN.md)
 
 [![Release](https://img.shields.io/github/v/release/javen110/glassa?style=flat-square)](https://github.com/javen110/glassa/releases)
 [![Downloads](https://img.shields.io/github/downloads/javen110/glassa/total?style=flat-square)](https://github.com/javen110/glassa/releases)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/javen110/glassa/releases)
-[![Size](https://img.shields.io/badge/APK-610KB-blue?style=flat-square)](https://github.com/javen110/glassa/releases)
+[![Size](https://img.shields.io/badge/APK-630KB-blue?style=flat-square)](https://github.com/javen110/glassa/releases)
 
 [⬇ Download](https://github.com/javen110/glassa/releases) · [Uptodown](https://glassa-photo-cleaner.en.uptodown.com/android) · [Issues](https://github.com/javen110/glassa/issues)
 
@@ -19,19 +19,22 @@
 
 ## Features
 
-- 👈 **Swipe to decide** — left to delete, right to keep, one photo at a time
-- 🗑️ **Built-in recycle bin** — deleted items stay recoverable inside the app
-- 🔒 **Fully offline** — no upload, no account, your photos never leave your phone
-- 🪶 **Tiny & fast** — only 610 KB, no ads, no tracking
+- 👈 **Swipe to decide** — swipe sideways to delete, up to keep, down to go back
+- ⭐ **Favorites & Trash in Stats** — double-tap to favorite; both live as cards at the top of Stats
+- 🗑️ **30-day Trash** — deleted by mistake? Restore anytime inside the app
+- 📤 **Long-press to share** — share the original photo or video from anywhere
+- ↕️ **Full-screen browsing** — open a photo or video and swipe up / down to the next one
 - 🎞️ **Photos and videos** — clean them separately, videos don't autoplay
-- 🌗 **Light & dark** — liquid-glass UI that follows your system
+- 🌈 **Liquid-glass UI** — a lens Dock and rainbow refraction that follow your finger
+- 🔒 **Fully offline** — no upload, no account, your photos never leave your phone
+- 🪶 **Tiny & fast** — only 630 KB, no ads, no tracking
 
 ## Download
 
 | Platform | Version | Size | Link |
 |---|---|---|---|
-| Android 8.0+ | 1.0 | 610 KB | [GitHub Release](https://github.com/javen110/glassa/releases) |
-| Android 8.0+ | 1.0 | 610 KB | [Uptodown](https://glassa-photo-cleaner.en.uptodown.com/android) |
+| Android 8.0+ | 1.0 | 630 KB | [GitHub Release](https://github.com/javen110/glassa/releases) |
+| Android 8.0+ | 1.0 | 630 KB | [Uptodown](https://glassa-photo-cleaner.en.uptodown.com/android) |
 
 ## Screenshots
 
