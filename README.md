@@ -1,50 +1,61 @@
-# Glassa — Swipe Your Gallery Clean
+<div align="center">
 
-## Only 618KB!
+<img src="assets/icon.png" width="128" alt="Glassa icon">
 
-**Just 618KB. Tiny, offline, ad-free, and your photos never leave your device.**
+# Glassa · 滑干净
 
-Glassa (滑干净) is a featherweight Android gallery cleaner. No account, no cloud, no ads, no tracking — it works completely offline and never uploads your photos.
+**Swipe left to delete, right to keep. Clean your photo library, fully offline.**
 
-## ⬇️ Download
+[English](README.md) · [简体中文](README_CN.md)
 
-**[Download glassa-1.0.apk (618KB)](https://github.com/javen110/glassa/releases/download/v1.0/glassa-1.0.apk)**
+[![Release](https://img.shields.io/github/v/release/javen110/glassa?style=flat-square)](https://github.com/javen110/glassa/releases)
+[![Downloads](https://img.shields.io/github/downloads/javen110/glassa/total?style=flat-square)](https://github.com/javen110/glassa/releases)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/javen110/glassa/releases)
+[![Size](https://img.shields.io/badge/APK-610KB-blue?style=flat-square)](https://github.com/javen110/glassa/releases)
 
-Or browse the [v1.0 release](https://github.com/javen110/glassa/releases/tag/v1.0).
+[⬇ Download](https://github.com/javen110/glassa/releases) · [Uptodown](https://glassa-photo-cleaner.en.uptodown.com/android) · [Issues](https://github.com/javen110/glassa/issues)
 
-## How it works
+</div>
 
-| Gesture | Action |
-|---|---|
-| Swipe left / right | Delete |
-| Swipe up | Keep |
-| Swipe down | Go back |
-| Double-tap | Favorite |
+## Features
 
-Deleted photos go to the **trash and are kept for 30 days**, so nothing is lost by accident — restore anything within 30 days.
+- 👈 **Swipe to decide** — left to delete, right to keep, one photo at a time
+- 🗑️ **Built-in recycle bin** — deleted items stay recoverable inside the app
+- 🔒 **Fully offline** — no upload, no account, your photos never leave your phone
+- 🪶 **Tiny & fast** — only 610 KB, no ads, no tracking
+- 🎞️ **Photos and videos** — clean them separately, videos don't autoplay
+- 🌗 **Light & dark** — liquid-glass UI that follows your system
 
-## Why Glassa?
+## Download
 
-- **Only 618KB** — smaller than a single photo
-- **100% offline** — no network needed, ever
-- **No ads** — clean and focused
-- **Private by design** — your photos are never uploaded
-- **30-day trash** — regret-proof deleting
+| Platform | Version | Size | Link |
+|---|---|---|---|
+| Android 8.0+ | 1.0 | 610 KB | [GitHub Release](https://github.com/javen110/glassa/releases) |
+| Android 8.0+ | 1.0 | 610 KB | [Uptodown](https://glassa-photo-cleaner.en.uptodown.com/android) |
 
 ## Screenshots
 
-![Glassa screenshot 1](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-1.jpg)
+<div align="center">
+<img src="assets/glassa-promo-en-1.jpg" width="19%">
+<img src="assets/glassa-promo-en-2.jpg" width="19%">
+<img src="assets/glassa-promo-en-3.jpg" width="19%">
+<img src="assets/glassa-promo-en-4.jpg" width="19%">
+<img src="assets/glassa-promo-en-5.jpg" width="19%">
+</div>
 
-![Glassa screenshot 2](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-2.jpg)
+## Support
 
-![Glassa screenshot 3](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-3.jpg)
+- 🐛 Found a bug? [Open an issue](https://github.com/javen110/glassa/issues)
+- ⭐ Like Glassa? A star helps more people find it
 
-![Glassa screenshot 4](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-4.jpg)
+## License
 
-![Glassa screenshot 5](https://github.com/javen110/glassa/releases/download/v1.0/glassa-promo-en-5.jpg)
+Free to use. Closed source — the APK is provided for personal use; redistribution requires permission from the authors.
 
-## Authors
+---
 
-Made by **Javen & Xiaojin (小金)**.
+<div align="center">
 
-> This repository contains documentation and release downloads only; Glassa is closed-source.
+Made with ❤️ by **Javen & Xiaojin**
+
+</div>
